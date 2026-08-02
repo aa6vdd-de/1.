@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="الشهادات الاحترافية المناسبة حسب الكلية والتخصص" name="description"/>
+<title>الشهادات المناسبة | إثراء المهني</title>
+<style>
+:root{--navy:#24224c;--navy2:#34316c;--gold:#c7a23a;--ink:#24263a;--muted:#707487;--line:#e4e5ec;--bg:#f6f7fa;--white:#fff;--soft:#f0f0f7;--shadow:0 18px 48px rgba(36,34,76,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}a{text-decoration:none;color:inherit}button,input,select{font:inherit}.container{width:min(1180px,calc(100% - 32px));margin:auto}
+.header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;box-shadow:0 6px 20px rgba(36,34,76,.05)}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:150px;height:60px;object-fit:contain}.brand b{color:var(--navy);font-size:18px}.nav{display:flex;gap:18px;font-size:14px;font-weight:800}.nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:58px 0 52px}.crumb{font-size:13px;color:rgba(255,255,255,.72)}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.25;margin:12px 0}.hero p{margin:0;color:rgba(255,255,255,.80);max-width:760px}.selection{margin-top:22px;display:flex;gap:9px;flex-wrap:wrap}.selection span{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);padding:7px 11px;border-radius:999px;font-size:13px}
+.main{padding:38px 0 65px}.toolbar{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;margin-bottom:22px}.toolbar p{margin:0;color:var(--muted)}.toolbar a{background:var(--navy);color:#fff;padding:10px 15px;border-radius:10px;font-weight:900;font-size:13px}.count{display:inline-block;background:#ececf5;color:var(--navy);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:900;margin-bottom:15px}
+.results{display:grid;gap:22px}.certificate{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}.cert-head{background:linear-gradient(135deg,#f7f7fb,#fff);padding:24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;border-bottom:1px solid var(--line)}.cert-icon{width:72px;height:72px;border-radius:18px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:32px}.cert-code{display:inline-block;background:#ececf5;color:var(--navy);padding:4px 9px;border-radius:999px;font-weight:900;font-size:12px;direction:ltr}.cert-head h2{margin:7px 0 3px;color:var(--navy);font-size:25px;line-height:1.4}.cert-field{color:var(--gold);font-weight:900;font-size:13px}.cert-body{padding:24px}.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail{border:1px solid var(--line);background:#fbfbfd;border-radius:14px;padding:16px}.detail.full{grid-column:1/-1}.detail h3{font-size:15px;margin:0 0 7px;color:var(--navy)}.detail p{margin:0;color:var(--muted);font-size:13px}.detail ul{margin:0;padding-right:18px;color:var(--muted);font-size:13px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chips span{background:#ededf5;color:var(--navy);padding:5px 8px;border-radius:999px;font-size:11px;font-weight:800}
+.providers{margin-top:22px;border-top:1px solid var(--line);padding-top:20px}.providers h3{margin:0;color:var(--navy);font-size:19px}.providers>p{margin:4px 0 14px;color:var(--muted);font-size:13px}.provider-card{display:grid;grid-template-columns:64px 1fr auto;gap:15px;align-items:center;border:1px solid #dcddea;border-radius:16px;padding:16px;background:linear-gradient(135deg,#fff,#f8f8fc)}.provider-logo{width:58px;height:58px;border-radius:15px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:950;font-size:21px}.provider-card h4{margin:0 0 4px;color:var(--navy)}.provider-card p{margin:0;color:var(--muted);font-size:12px}.provider-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.provider-tags span{background:#ececf5;color:var(--navy);padding:4px 8px;border-radius:999px;font-size:10px;font-weight:800}.visit{display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;padding:11px 16px;border-radius:10px;font-weight:900;white-space:nowrap}.visit:hover{background:#171634}.neutral-note{margin-top:11px!important;font-size:11px!important}.empty{display:none;background:#fff;border:1px dashed #c7cad8;border-radius:18px;padding:40px;text-align:center;color:var(--muted)}
+.footer{background:var(--navy);color:#fff;padding:25px 0;text-align:center;font-size:12px}.footer p{margin:0;color:rgba(255,255,255,.78)}
+@media(max-width:760px){.head{height:72px}.brand img{width:125px}.brand b,.nav{display:none}.hero{padding:42px 0}.toolbar{grid-template-columns:1fr}.toolbar a{text-align:center}.cert-head{grid-template-columns:58px 1fr;padding:18px}.cert-icon{width:56px;height:56px;font-size:26px}.cert-head h2{font-size:20px}.cert-body{padding:17px}.detail-grid{grid-template-columns:1fr}.detail.full{grid-column:auto}.provider-card{grid-template-columns:54px 1fr}.provider-logo{width:50px;height:50px}.visit{grid-column:1/-1;width:100%}}
+</style>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/theme.css" rel="stylesheet"/></head>
+<body>
+<header class="header"><div class="container head"><a class="brand" href="index.html"><img alt="شعار إثراء المهني" src="ethraa-logo.png"/></a><nav class="nav"><a href="index.html">الرئيسية</a><a href="results.html">جميع الشهادات</a><a href="platforms.html">الجهات المتاحة</a></nav></div></header>
+<section class="hero"><div class="container"><div class="crumb">الرئيسية ← الشهادات المناسبة</div><h1>الشهادات المناسبة لمسارك</h1><p>تعرف على تفاصيل كل شهادة، ثم شاهد الجهات التي تقدم برنامج التحضير واختر الجهة المناسبة لك بنفسك.</p><div class="selection" id="selection"></div></div></section>
+<main class="main" id="results"><div class="container"><div class="toolbar"><p id="intro">يتم الآن عرض الشهادات المقترحة بناءً على اختيارك.</p><a href="index.html#home">تغيير الكلية أو التخصص</a></div><span class="count" id="count"></span><section class="results" id="resultsList"></section><div class="empty" id="empty"><b>لا توجد شهادات مطابقة لهذا الاختيار حاليًا.</b><br/>جرّب اختيار تخصص آخر أو استعرض جميع الشهادات.</div></div></main>
+<footer class="footer"><div class="container"><p>إثراء المهني منصة تعريف ومقارنة، والتسجيل النهائي يتم في الموقع الرسمي للجهة التي يختارها المستفيد.</p></div></footer>
+<script>
+window.CERTIFICATES = [
+      {
+        code: 'CBP-M', title: 'محترف أعمال معتمد في التسويق', field: 'التسويق والمبيعات', icon: '📣', issuer: 'IBTA', hours: 20,
+        summary: 'تطوير مهارات تحليل السوق وسلوك المستهلك وبناء الخطط التسويقية وإدارة العلامة التجارية.',
+        colleges: ['كلية إدارة الأعمال', 'كلية السياحة والضيافة', 'كلية التصاميم والفنون'],
+        majors: ['التسويق', 'إدارة الأعمال', 'نظم المعلومات الإدارية', 'إدارة الضيافة', 'التصميم والأزياء للمشاريع التجارية'],
+        skills: ['أبحاث السوق', 'سلوك المستهلك', 'التخطيط التسويقي', 'تموضع العلامة التجارية'], fit: 'ملاءمة عالية لطلاب التسويق وإدارة الأعمال، وملاءمة مساندة للتخصصات المرتبطة بخدمة العملاء وريادة الأعمال.'
+      },
+      {
+        code: 'CBP-LS', title: 'محترف أعمال معتمد في القيادة الإدارية', field: 'القيادة والإدارة', icon: '🧭', issuer: 'IBTA', hours: 15,
+        summary: 'تنمية مهارات القيادة واتخاذ القرار وبناء الفرق والتحفيز وصياغة الرؤية والرسالة.',
+        colleges: ['كلية إدارة الأعمال', 'كلية التربية والآداب', 'جميع الكليات'],
+        majors: ['إدارة الأعمال', 'نظم المعلومات الإدارية', 'الإدارة والتخطيط التربوي', 'جميع التخصصات للمهارات القيادية'],
+        skills: ['القيادة', 'اتخاذ القرار', 'بناء الفرق', 'التحفيز'], fit: 'شهادة مشتركة ومناسبة للطلاب المتوقع توليهم أدواراً قيادية أو إشرافية في أي مجال.'
+      },
+      {
+        code: 'CBP-S', title: 'محترف أعمال معتمد في المبيعات', field: 'التسويق والمبيعات', icon: '🤝', issuer: 'IBTA', hours: 15,
+        summary: 'إتقان دورة البيع والاستقطاب والتفاوض ومعالجة الاعتراضات وإغلاق الصفقات وبناء علاقات العملاء.',
+        colleges: ['كلية إدارة الأعمال', 'كلية السياحة والضيافة'],
+        majors: ['التسويق', 'إدارة الأعمال', 'التمويل والاستثمار', 'نظم المعلومات الإدارية', 'إدارة الضيافة'],
+        skills: ['الاستقطاب', 'العروض البيعية', 'التفاوض', 'إغلاق الصفقات'], fit: 'ملاءمة عالية للتسويق وإدارة الأعمال، ومفيدة لمسارات الضيافة والخدمات وريادة الأعمال.'
+      },
+      {
+        code: 'CBP-CS', title: 'محترف أعمال معتمد في خدمة العملاء', field: 'خدمة العملاء', icon: '💬', issuer: 'IBTA', hours: 15,
+        summary: 'تطوير التواصل وحل المشكلات والتعامل مع الشكاوى وتقديم الخدمة عبر الهاتف والقنوات الرقمية.',
+        colleges: ['كلية إدارة الأعمال', 'كلية السياحة والضيافة', 'الكلية التطبيقية'],
+        majors: ['التسويق', 'إدارة الأعمال', 'إدارة الضيافة', 'الإدارة المكتبية', 'السجلات الطبية'],
+        skills: ['التواصل المهني', 'حل المشكلات', 'إدارة الشكاوى', 'الخدمة الرقمية'], fit: 'مناسبة للتخصصات التي تتعامل مباشرة مع المستفيدين والعملاء والمرضى والزوار.'
+      },
+      {
+        code: 'CBP-PM', title: 'محترف أعمال معتمد في إدارة المشاريع', field: 'إدارة المشاريع', icon: '📋', issuer: 'IBTA', hours: 25,
+        summary: 'أساس مهني في تخطيط المشاريع وإدارة الوقت والتكلفة والجودة والموارد والمخاطر.',
+        colleges: ['كلية الهندسة', 'كلية إدارة الأعمال', 'كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['الهندسة الصناعية', 'الهندسة المدنية', 'الهندسة الكهربائية', 'الهندسة الميكانيكية', 'إدارة الأعمال', 'نظم المعلومات الإدارية', 'علوم الحاسب', 'تقنية المعلومات', 'هندسة الحاسب', 'تقنية هندسة الإنشاءات'],
+        skills: ['تخطيط المشروع', 'إدارة الموارد', 'إدارة المخاطر', 'الإغلاق والتوثيق'], fit: 'ملاءمة عالية للتخصصات التي تعمل بالمشاريع التقنية والهندسية والإدارية.'
+      },
+      {
+        code: 'CBP-LTS', title: 'محترف أعمال معتمد في القيادة خلال التغيير', field: 'القيادة والإدارة', icon: '🔄', issuer: 'IBTA', hours: 15,
+        summary: 'إدارة التحول المؤسسي والتعامل مع مقاومة التغيير وقيادة المبادرات وترسيخ التغيير.',
+        colleges: ['كلية إدارة الأعمال', 'كلية التربية والآداب'],
+        majors: ['إدارة الأعمال', 'نظم المعلومات الإدارية', 'إدارة الموارد البشرية', 'الإدارة والتخطيط التربوي'],
+        skills: ['قيادة التغيير', 'إدارة المقاومة', 'التواصل المؤسسي', 'المرونة التنظيمية'], fit: 'مناسبة للقيادات المستقبلية ومسارات الموارد البشرية والتطوير التنظيمي.'
+      },
+      {
+        code: 'CBP-CM', title: 'محترف أعمال معتمد في إدارة النزاعات', field: 'القيادة والإدارة', icon: '⚖️', issuer: 'IBTA', hours: 15,
+        summary: 'تحليل النزاعات والتفاوض والاستماع الفعال والتعامل مع الشخصيات الصعبة وحل الخلافات.',
+        colleges: ['كلية إدارة الأعمال', 'كلية التربية والآداب', 'كلية السياحة والضيافة'],
+        majors: ['إدارة الأعمال', 'إدارة الموارد البشرية', 'التربية وعلم النفس', 'الإدارة والتخطيط التربوي', 'إدارة الضيافة'],
+        skills: ['حل النزاعات', 'الاستماع الفعال', 'التفاوض', 'التواصل الإيجابي'], fit: 'مفيدة للمسارات القيادية والموارد البشرية وخدمة المستفيدين والعمل الجماعي.'
+      },
+      {
+        code: 'PMP', title: 'محترف في إدارة المشاريع', field: 'إدارة المشاريع', icon: '🏗️', issuer: 'PMI', hours: 35,
+        summary: 'تحضير مهني متقدم لإدارة الأشخاص والعمليات وبيئة الأعمال وفق إطار إدارة المشاريع.',
+        colleges: ['كلية الهندسة', 'كلية الحاسبات وتقنية المعلومات', 'كلية إدارة الأعمال', 'الكلية التطبيقية'],
+        majors: ['جميع تخصصات الهندسة', 'علوم الحاسب', 'تقنية المعلومات', 'هندسة الحاسب', 'إدارة الأعمال', 'نظم المعلومات الإدارية', 'تقنية هندسة الإنشاءات'],
+        skills: ['إدارة الفرق', 'تخطيط وتنفيذ المشاريع', 'الجودة والمخاطر', 'بيئة الأعمال'], fit: 'ملاءمة عالية للخريجين والممارسين ممن لديهم أو يسعون إلى خبرة عملية في إدارة المشاريع.'
+      },
+      {
+        code: 'CBP-AB', title: 'محترف أعمال معتمد في المحاسبة والميزانية', field: 'المالية والمحاسبة', icon: '🧾', issuer: 'IBTA', hours: 25,
+        summary: 'إعداد القيود والقوائم المالية وتحليلها وإدارة الحسابات والتكاليف والمخزون والميزانيات.',
+        colleges: ['كلية إدارة الأعمال', 'الكلية التطبيقية'],
+        majors: ['المحاسبة', 'التمويل والاستثمار', 'إدارة الأعمال', 'نظم المعلومات الإدارية', 'الإدارة المكتبية'],
+        skills: ['القيود المحاسبية', 'القوائم المالية', 'إدارة الميزانيات', 'تحليل الأداء المالي'], fit: 'ملاءمة عالية للمحاسبة والتمويل، ومساندة للإدارة والأعمال.'
+      },
+      {
+        code: 'CBP-HR', title: 'محترف أعمال معتمد في إدارة الموارد البشرية', field: 'الموارد البشرية', icon: '👥', issuer: 'IBTA', hours: 25,
+        summary: 'إدارة التوظيف والأداء والتعويضات والتطوير والثقافة المؤسسية والسياسات والأنظمة.',
+        colleges: ['كلية إدارة الأعمال', 'كلية التربية والآداب'],
+        majors: ['إدارة الأعمال', 'إدارة الموارد البشرية', 'نظم المعلومات الإدارية', 'الإدارة والتخطيط التربوي', 'التربية وعلم النفس'],
+        skills: ['التوظيف والاختيار', 'تقييم الأداء', 'التعويضات', 'الثقافة المؤسسية'], fit: 'ملاءمة عالية لإدارة الأعمال والموارد البشرية، ومناسبة للمسارات التنظيمية والتربوية.'
+      },
+      {
+        code: 'IC3', title: 'الشهادة الدولية للحاسب والإنترنت', field: 'المهارات الرقمية', icon: '🌐', issuer: 'Certiport', hours: 60,
+        summary: 'أساس شامل في الحاسب والإنترنت والمواطنة الرقمية وإدارة المعلومات والإنتاجية الرقمية.',
+        colleges: ['جميع الكليات', 'الكلية التطبيقية'],
+        majors: ['جميع التخصصات', 'الإدارة المكتبية', 'السجلات الطبية', 'إدارة أنظمة الشبكات'],
+        skills: ['أساسيات التقنية', 'المواطنة الرقمية', 'إدارة المعلومات', 'الأمان الرقمي'], fit: 'شهادة تأسيسية مناسبة لجميع طلاب الجامعة، خصوصاً المبتدئين في المهارات الرقمية.'
+      },
+      {
+        code: 'CBP-CT', title: 'أخصائي تكنولوجيا الحاسب الآلي', field: 'تقنية المعلومات', icon: '🖥️', issuer: 'IBTA', hours: 25,
+        summary: 'فهم مكونات الحاسب وأنظمة التشغيل والشبكات وأمن المعلومات وحل المشكلات التقنية.',
+        colleges: ['كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['تقنية المعلومات', 'علوم الحاسب', 'هندسة الحاسب', 'إدارة أنظمة الشبكات', 'أنظمة المراقبة'],
+        skills: ['العتاد والبرمجيات', 'أنظمة التشغيل', 'أساسيات الشبكات', 'الدعم الفني'], fit: 'ملاءمة عالية للتخصصات التقنية والدعم الفني والبنية التحتية.'
+      },
+      {
+        code: 'MOS', title: 'أخصائي مايكروسوفت أوفيس', field: 'المهارات الرقمية', icon: '📊', issuer: 'Microsoft', hours: 60,
+        summary: 'احتراف Word وExcel وPowerPoint وOutlook لرفع الإنتاجية وإدارة البيانات والمستندات.',
+        colleges: ['جميع الكليات', 'كلية إدارة الأعمال', 'الكلية التطبيقية'],
+        majors: ['جميع التخصصات', 'المحاسبة', 'إدارة الأعمال', 'نظم المعلومات الإدارية', 'الإدارة المكتبية', 'السجلات الطبية'],
+        skills: ['معالجة النصوص', 'الجداول والبيانات', 'العروض التقديمية', 'البريد والتنظيم'], fit: 'شهادة مشتركة ومفيدة لجميع التخصصات الأكاديمية والإدارية.'
+      },
+      {
+        code: 'OSHA', title: 'الصحة والسلامة المهنية بمعايير الأوشا الأمريكية', field: 'الصحة والسلامة المهنية', icon: '🦺', issuer: 'OSHA', hours: 30,
+        summary: 'تقييم المخاطر والوقاية من الحوادث وتطبيق اشتراطات السلامة في البيئات الصناعية والإنشائية.',
+        colleges: ['كلية الهندسة', 'الكلية التطبيقية', 'كلية العلوم'],
+        majors: ['الهندسة الصناعية', 'الهندسة المدنية', 'الهندسة الميكانيكية', 'الهندسة الكهربائية', 'تقنية هندسة الإنشاءات', 'الدراسات البيئية', 'حماية البيئة والموارد الطبيعية', 'الكيمياء والأحياء للمختبرات'],
+        skills: ['تقييم المخاطر', 'السلامة الصناعية', 'الوقاية من الحوادث', 'الالتزام المهني'], fit: 'ملاءمة عالية للتخصصات الهندسية والبيئية والمخبرية ومواقع العمل.'
+      },
+      {
+        code: 'NEBOSH-HSA', title: 'الصحة والسلامة المهنية بمعايير النيبوش البريطانية', field: 'الصحة والسلامة المهنية', icon: '🛡️', issuer: 'NEBOSH', hours: 20,
+        summary: 'إدارة المخاطر وقيادة السلامة والالتزام بالأنظمة وبناء ثقافة مؤسسية داعمة للصحة المهنية.',
+        colleges: ['كلية الهندسة', 'الكلية التطبيقية', 'كلية العلوم', 'الكليات الصحية'],
+        majors: ['جميع تخصصات الهندسة', 'تقنية هندسة الإنشاءات', 'الدراسات البيئية', 'حماية البيئة والموارد الطبيعية', 'الكيمياء والأحياء', 'التخصصات الصحية ذات البيئات التشغيلية'],
+        skills: ['قيادة السلامة', 'إدارة المخاطر', 'الامتثال', 'التحسين المستمر'], fit: 'مناسبة للمشرفين والمهندسين والمتخصصين في السلامة والبيئة والجودة.'
+      },
+      {
+        code: 'SEC+', title: 'أمن المعلومات Security+', field: 'الأمن السيبراني', icon: '🔐', issuer: 'CompTIA', hours: 40,
+        summary: 'تأسيس مهني في حماية الأنظمة والشبكات وإدارة الهوية والمخاطر والاستجابة للحوادث.',
+        colleges: ['كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['تقنية المعلومات', 'علوم الحاسب', 'هندسة الحاسب', 'إدارة أنظمة الشبكات', 'أنظمة المراقبة'],
+        skills: ['التهديدات والثغرات', 'البنية الأمنية', 'الهوية والصلاحيات', 'الاستجابة للحوادث'], fit: 'ملاءمة عالية لطلاب الحاسب وتقنية المعلومات والراغبين في دخول الأمن السيبراني.'
+      },
+      {
+        code: 'NETWORK+', title: 'أساسيات الشبكات Network+', field: 'الشبكات والبنية التحتية', icon: '🕸️', issuer: 'CompTIA', hours: 40,
+        summary: 'تصميم الشبكات وتنفيذها وإدارتها وتأمينها واستكشاف أعطالها باستخدام الأدوات المهنية.',
+        colleges: ['كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['تقنية المعلومات', 'هندسة الحاسب', 'علوم الحاسب', 'إدارة أنظمة الشبكات', 'أنظمة المراقبة'],
+        skills: ['مفاهيم الشبكات', 'تنفيذ الشبكات', 'أمن الشبكات', 'استكشاف الأعطال'], fit: 'ملاءمة عالية لمسارات الشبكات والدعم التقني والبنية التحتية.'
+      },
+      {
+        code: 'A+', title: 'فني حاسب آلي CompTIA A+', field: 'تقنية المعلومات', icon: '🧰', issuer: 'CompTIA', hours: 40,
+        summary: 'صيانة الحاسب وأنظمة التشغيل والدعم الفني والشبكات الأساسية واستكشاف الأعطال.',
+        colleges: ['كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['تقنية المعلومات', 'هندسة الحاسب', 'علوم الحاسب', 'إدارة أنظمة الشبكات', 'أنظمة المراقبة'],
+        skills: ['صيانة الأجهزة', 'أنظمة التشغيل', 'الدعم الفني', 'استكشاف الأخطاء'], fit: 'شهادة بداية قوية للراغبين في الدعم الفني وصيانة الأجهزة والبنية التحتية.'
+      },
+      {
+        code: 'CYSA+', title: 'محلل الأمن السيبراني CySA+', field: 'الأمن السيبراني', icon: '🧠', issuer: 'CompTIA', hours: 40,
+        summary: 'تحليل البيانات الأمنية وكشف التهديدات وإدارة الثغرات والاستجابة للحوادث وإعداد التقارير.',
+        colleges: ['كلية الحاسبات وتقنية المعلومات', 'الكلية التطبيقية'],
+        majors: ['تقنية المعلومات', 'علوم الحاسب', 'هندسة الحاسب', 'أمن المعلومات', 'إدارة أنظمة الشبكات'],
+        skills: ['تحليل السجلات', 'كشف التهديدات', 'إدارة الثغرات', 'الاستجابة للحوادث'], fit: 'ملاءمة متقدمة لطلاب وخريجي الحاسب ممن لديهم أساس تقني ويرغبون في التحليل الأمني.'
+      }
+    ];
+
+</script>
+<script>
+const certificates=window.CERTIFICATES||[];
+const params=new URLSearchParams(location.search);
+const college=params.get('college')||'';
+const major=params.get('major')||'';
+const field=params.get('field')||'';
+const providerUrl='https://aa6vdd-de.github.io/mohteref/';
+const normalize=t=>(t||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim();
+const selection=document.getElementById('selection');
+if(college) selection.insertAdjacentHTML('beforeend',`<span>الكلية: ${college}</span>`);
+if(major) selection.insertAdjacentHTML('beforeend',`<span>التخصص: ${major}</span>`);
+if(field) selection.insertAdjacentHTML('beforeend',`<span>المجال: ${field}</span>`);
+if(!college&&!major&&!field) selection.innerHTML='<span>جميع الشهادات</span>';
+function isMatch(c){
+  const collegeMatch=!college||c.colleges.includes(college)||c.colleges.includes('جميع الكليات');
+  const majorN=normalize(major);
+  const majorMatch=!major||c.majors.some(m=>normalize(m).includes(majorN)||majorN.includes(normalize(m)))||c.majors.includes('جميع التخصصات')||c.majors.includes('جميع التخصصات للمهارات القيادية');
+  const fieldMatch=!field||c.field===field;
+  return collegeMatch&&majorMatch&&fieldMatch;
+}
+let matched=certificates.filter(isMatch);
+// إذا لم يوجد تطابق حرفي للتخصص، نعرض الشهادات المناسبة للكلية بدل إظهار صفحة فارغة.
+if(!matched.length && college){
+  matched=certificates.filter(c=>c.colleges.includes(college)||c.colleges.includes('جميع الكليات'));
+}
+// وإذا لم توجد بيانات للكلية بعد، نعرض الشهادات العامة حتى تبقى الصفحة مفيدة للمستفيد.
+if(!matched.length){
+  matched=certificates.filter(c=>c.colleges.includes('جميع الكليات')||c.majors.includes('جميع التخصصات'));
+}
+const audience=c=>`الطلاب والخريجون والمهنيون في تخصصات ${c.majors.slice(0,4).join('، ')}، وكل من يرغب في تطوير مهاراته في مجال ${c.field}.`;
+const requirements=c=>c.code==='PMP'?'تتطلب الشهادة المهنية استيفاء متطلبات الجهة المانحة، ومنها الخبرة والتعليم والتدريب وفق المسار المعتمد. راجع التفاصيل الرسمية قبل التسجيل.':'تختلف متطلبات دخول الاختبار والحصول على الشهادة حسب الجهة المانحة. برنامج التحضير المعروض يساعد على الاستعداد ولا يغني عن مراجعة الشروط الرسمية.';
+const jobs=c=>({
+'إدارة المشاريع':'مدير مشروع، منسق مشروع، عضو مكتب إدارة المشاريع، قائد فريق.',
+'التسويق والمبيعات':'أخصائي تسويق، مسؤول مبيعات، مدير حسابات، أخصائي علامة تجارية.',
+'الأمن السيبراني':'محلل أمن سيبراني، محلل مركز عمليات أمنية، مسؤول أمن معلومات.',
+'الموارد البشرية':'أخصائي موارد بشرية، مسؤول توظيف، أخصائي تطوير وتنمية مواهب.',
+'المالية والمحاسبة':'محاسب، مساعد محاسب، محلل مالي، مسؤول ميزانية.',
+'خدمة العملاء':'ممثل خدمة عملاء، مشرف مركز اتصال، مسؤول تجربة عميل.',
+'المهارات الرقمية':'مستخدم تطبيقات مكتبية محترف، منسق إداري، دعم أعمال رقمي.',
+'تقنية المعلومات':'أخصائي دعم فني، فني حاسب، مسؤول أنظمة أو شبكات مبتدئ.',
+'القيادة والإدارة':'مشرف فريق، قائد وحدة، منسق إداري، مدير عمليات.'
+}[c.field]||`وظائف ومسارات مهنية مرتبطة بمجال ${c.field}.`);
+function renderCertificate(c){
+return `<article class="certificate">
+  <header class="cert-head"><div class="cert-icon">${c.icon}</div><div><span class="cert-code">${c.code}</span><h2>${c.title}</h2><div class="cert-field">${c.field}</div></div></header>
+  <div class="cert-body">
+    <div class="detail-grid">
+      <section class="detail full"><h3>تعريف الشهادة</h3><p>${c.summary}</p></section>
+      <section class="detail"><h3>الجهة المانحة</h3><p>${c.issuer}</p></section>
+      <section class="detail"><h3>مدة برنامج التحضير</h3><p>${c.hours} ساعة تدريبية لدى الجهة المتاحة حاليًا، وقد تختلف الخطة بين المراكز.</p></section>
+      <section class="detail"><h3>الفئة المستهدفة</h3><p>${audience(c)}</p></section>
+      <section class="detail"><h3>المتطلبات</h3><p>${requirements(c)}</p></section>
+      <section class="detail"><h3>المهارات المكتسبة</h3><div class="chips">${c.skills.map(x=>`<span>${x}</span>`).join('')}</div></section>
+      <section class="detail"><h3>الوظائف المرتبطة</h3><p>${jobs(c)}</p></section>
+      <section class="detail full"><h3>التخصصات والكليات المناسبة</h3><div class="chips">${[...c.colleges,...c.majors].map(x=>`<span>${x}</span>`).join('')}</div><p style="margin-top:10px">${c.fit}</p></section>
+    </div>
+    <section class="providers"><h3>الجهات التي تقدم برنامج التحضير</h3><p>اختر الجهة المناسبة لك. لا يتم تحويلك لأي جهة تلقائيًا.</p>
+      <article class="provider-card"><div class="provider-logo">م</div><div><h4>مركز محترف</h4><p>الجهة المتاحة حاليًا لتقديم برنامج التحضير لهذه الشهادة.</p><div class="provider-tags"><span>السعر: يظهر في موقع الجهة</span><span>النمط: عن بُعد</span><span>الموقع: متاح من جميع المناطق</span><span>${c.hours} ساعة</span></div></div><a class="visit" href="${providerUrl}" target="_blank" rel="noopener noreferrer">زيارة موقع الجهة</a></article>
+      <p class="neutral-note">عند إضافة جهات جديدة ستظهر هنا بنفس المستوى ليقارن المستفيد بينها ويختار بنفسه.</p>
+    </section>
+  </div>
+</article>`}
+const list=document.getElementById('resultsList');
+list.innerHTML=matched.map(renderCertificate).join('');
+document.getElementById('count').textContent=`${matched.length} شهادة مناسبة`;
+document.getElementById('empty').style.display=matched.length?'none':'block';
+if(major) document.getElementById('intro').innerHTML=`الشهادات المقترحة لتخصص <b>${major}</b> في <b>${college}</b>. تعرض تفاصيل كل شهادة والجهات المقدمة لها في الصفحة نفسها.`;
+if(!certificates.length){
+  document.getElementById('intro').innerHTML='<b>تعذر تحميل بيانات الشهادات.</b> استخدم النسخة الكاملة من الموقع وتأكد من رفع جميع الملفات.';
+}
+</script>
+</body>
+</html>
